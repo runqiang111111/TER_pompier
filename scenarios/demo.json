@@ -1,0 +1,43 @@
+{
+  "name": "Démo – relief et barrière",
+  "map": {
+    "image": "../maps/demo.png"
+  },
+  "base": [
+    2,
+    2
+  ],
+  "strategy": "coverage",
+  "frequency": 8,
+  "robots": [
+    {
+      "name": "Chenille",
+      "robot_type": "tracked"
+    },
+    {
+      "name": "Pattes",
+      "robot_type": "legged"
+    },
+    {
+      "name": "Roues",
+      "robot_type": "wheeled"
+    }
+  ],
+  "fires": [
+    {
+      "x": 55,
+      "y": 12,
+      "intensity": 160
+    },
+    {
+      "x": 20,
+      "y": 35,
+      "intensity": 90
+    },
+    {
+      "x": 62,
+      "y": 40,
+      "intensity": 50
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Ville – deux feux, stratégie du plus proche",
+  "map": {
+    "image": "../maps/ville.png"
+  },
+  "base": [
+    2,
+    2
+  ],
+  "strategy": "nearest",
+  "frequency": 10,
+  "robots": [
+    {
+      "name": "R1",
+      "robot_type": "wheeled"
+    },
+    {
+      "name": "R2",
+      "robot_type": "wheeled"
+    },
+    {
+      "name": "R3",
+      "robot_type": "tracked"
+    }
+  ],
+  "fires": [
+    {
+      "x": 30,
+      "y": 20,
+      "intensity": 70
+    },
+    {
+      "x": 50,
+      "y": 33,
+      "intensity": 100
+    }
+  ]
+}
